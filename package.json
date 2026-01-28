@@ -1,0 +1,9 @@
+{
+  "name": "browser-debug-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for browser extension debug logs",
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
