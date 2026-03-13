@@ -2,8 +2,8 @@ import { getStore } from "@netlify/blobs";
 
 // Max logs to keep (older ones get trimmed)
 const MAX_LOGS = 5000;
-// Max age in milliseconds (24 hours)
-const MAX_AGE = 24 * 60 * 60 * 1000;
+// Max age in milliseconds (3 hours)
+const MAX_AGE = 3 * 60 * 60 * 1000;
 
 export default async function handler(request, context) {
   // Handle CORS preflight
