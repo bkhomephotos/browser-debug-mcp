@@ -66,7 +66,7 @@ async function getLogs(params = {}) {
     logs.sort((a, b) => b.timestamp - a.timestamp);
     
     return {
-      logs: logs.slice(0, 200), // Limit to 200 most recent
+      logs: logs.slice(0, 1000), // Limit to 1000 most recent
       total: logs.length,
       query: { extension, minutes, level }
     };
